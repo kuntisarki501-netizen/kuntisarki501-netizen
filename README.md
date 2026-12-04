@@ -71,6 +71,6 @@ I'm a final-year Computer Science student who builds machine learning models, NL
 
 ## 📬 Let's Connect
 
-📧 Email: [kuntisarki501@gmail.com](mailto:kuntisarki501@gmail.com)
-🔗 LinkedIn: [linkedin.com/in/kunti-sarki-143aa9333](https://www.linkedin.com/in/kunti-sarki-143aa9333/)
-🌐 Portfolio: [YOUR-PORTFOLIO-LINK](https://kunti-sarki-portfolio.onrender.com/)
+📬 Let's Connect
+
+📧 Email: kuntisarki501@gmail.com<br> 🔗 LinkedIn: linkedin.com/in/kunti-sarki-143aa9333<br> 🌐 Portfolio: (https://kunti-sarki-portfolio.onrender.com)
