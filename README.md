@@ -1,9 +1,6 @@
 # Kunti Sarki
 
-🚀 Data Scientist | 🤖 ML & NLP | 💬 RAG & LLM Apps
-📍 Kathmandu, Nepal
-🌐 [Portfolio Website](https://kunti-sarki-portfolio.onrender.com/)
-🔗 [LinkedIn](https://www.linkedin.com/in/kunti-sarki-143aa9333/)
+🚀 Data Scientist | 🤖 ML & NLP | 💬 RAG & LLM Apps<br> 📍 Kathmandu, Nepal<br> 🌐 [Portfolio Website](https://kunti-sarki-portfolio.onrender.com/)<br> 🔗 [LinkedIn](https://www.linkedin.com/in/kunti-sarki-143aa9333/)
 
 ## 💡 About Me
 
